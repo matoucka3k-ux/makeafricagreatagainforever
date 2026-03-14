@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAKE AFRICA GREAT AGAIN — Premium Essentials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__logo">MAGA</div>
+    <a href="#products" class="nav__cta">Shop</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg-text" aria-hidden="true">
+      <span>MAKE</span>
+      <span>AFRICA</span>
+      <span>GREAT AGAIN</span>
+    </div>
+    <div class="hero__content">
+      <p class="hero__pre">MAKE</p>
+      <h1 class="hero__title">AFRICA</h1>
+      <p class="hero__sub">GREAT AGAIN</p>
+      <a href="#products" class="hero__btn">↓&nbsp;&nbsp;&nbsp;Collection</a>
+    </div>
+  </section>
+
+  <!-- DROP LABEL -->
+  <div class="drop-label">Collection 01 — Drop 2025</div>
+
+  <!-- PRODUCTS -->
+  <section class="products" id="products">
+
+    <!-- Product 1 -->
+    <div class="product-card">
+      <div class="product-card__img-wrap">
+        <img src="images/tee-front.jpg" alt="Single Jersey Tee Make Africa Great Again — Vert Forêt" />
+      </div>
+      <div class="product-card__info">
+        <h2 class="product-card__name">Single Jersey Tee</h2>
+        <p class="product-card__ref">Vert Forêt · MAGA-001</p>
+        <p class="product-card__price">39 €</p>
+        <div class="product-card__size-wrap">
+          <label for="size-tee">Taille</label>
+          <select id="size-tee" name="size-tee">
+            <option value="XS">XS</option>
+            <option value="S">S</option>
+            <option value="M" selected>M</option>
+            <option value="L">L</option>
+            <option value="XL">XL</option>
+          </select>
+        </div>
+        <button class="btn-add" onclick="openCheckout('Single Jersey Tee', 39, 'MAGA-001', document.getElementById(\'size-tee\').value)">Ajouter au panier</button>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card">
+      <div class="product-card__img-wrap">
+        <img src="images/cap-front.jpg" alt="Vintage Corduroy Cap Make Africa Great Again — Rouge Brique" />
+      </div>
+      <div class="product-card__info">
+        <h2 class="product-card__name">Vintage Corduroy Cap</h2>
+        <p class="product-card__ref">Rouge Brique · MAGA-002</p>
+        <p class="product-card__price">29 €</p>
+        <div class="product-card__size-wrap">
+          <label for="size-cap">Taille</label>
+          <select id="size-cap" name="size-cap">
+            <option value="Unique" selected>Unique</option>
+          </select>
+        </div>
+        <button class="btn-add" onclick="openCheckout('Vintage Corduroy Cap', 29, 'MAGA-002', document.getElementById(\'size-cap\').value)">Ajouter au panier</button>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- FOOTER LOGO -->
+  <div class="footer-logo" aria-hidden="true">
+    <span>MAKE</span>
+    <span>AFRICA</span>
+    <span>GREAT AGAIN</span>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a href="mailto:contact@makeafricagreatagain.com">Contact</a>
+    <a href="#">Livraison</a>
+    <a href="#">Mentions légales</a>
+    <p class="footer__copy">© 2025 · Premium Essentials</p>
+  </footer>
+
+  <!-- ==================== CHECKOUT MODAL ==================== -->
+  <div class="modal-overlay" id="modal-overlay" onclick="closeCheckout(event)">
+    <div class="modal" id="modal">
+      <button class="modal__close" onclick="closeCheckout(null, true)">✕</button>
+      <h2 class="modal__title">Finaliser la commande</h2>
+
+      <div class="modal__summary" id="modal-summary"></div>
+
+      <!-- PayPal SDK is loaded dynamically -->
+      <div id="paypal-button-container"></div>
+
+      <p class="modal__secure">🔒 Paiement sécurisé via PayPal</p>
+    </div>
+  </div>
+
+  <!-- SUCCESS TOAST -->
+  <div class="toast" id="toast">✅ Paiement confirmé — Merci pour votre commande !</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
