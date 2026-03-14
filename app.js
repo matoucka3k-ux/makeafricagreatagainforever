@@ -12,7 +12,7 @@
    &components=buttons&intent=capture sur l'URL du SDK.
    ============================================= */
 
-const PAYPAL_CLIENT_ID = "YOUR_PAYPAL_CLIENT_ID"; // ← remplace ici
+const PAYPAL_CLIENT_ID = "AcqaY5iG5cAl5bsu5rtE8k2RvsiOcbzvmGlCKB5nSQ0eebouIOJVxo8veB-AzkRbOAe5xP837aIq738o"; // ← remplace ici
 
 // ── État courant du checkout ──────────────────
 let currentOrder = null;
